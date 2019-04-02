@@ -4,8 +4,4 @@ It implements the Meeus' Astronomical Algorithms in order to deal with Julian da
 
 [User manual](https://drive.google.com/file/d/1veuQseZx6c0_bJHqKPpUZVpuigydSYPH/view)
 
-<object data="https://www.dropbox.com/s/sy5537nq02lzpv6/arqastwb.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="https://www.dropbox.com/s/sy5537nq02lzpv6/arqastwb.pdf">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://www.dropbox.com/s/sy5537nq02lzpv6/arqastwb.pdf">Download PDF</a>.</p>
-    </embed>
-</object>
+[Project Presentation](https://www.dropbox.com/s/sy5537nq02lzpv6/arqastwb.pdf "Project Presentation PDF")
